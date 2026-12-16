@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="headerTitle headerDesc">
+  <title id="headerTitle">Itz Software DevOps — Abdulganiyyu Mustapha Muhammad</title>
+  <desc id="headerDesc">Software Engineer, Full-Stack Developer, and Blockchain Engineer building intelligent software, secure smart contracts, and AI systems.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="52%" stop-color="#0D1B2A"/>
+      <stop offset="100%" stop-color="#071324"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07111F" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="84%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#07111F" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAF2FF"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="2" y="2" width="1276" height="316" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1276" height="316" rx="16" fill="url(#techGrid)"/>
+  <rect x="2" y="2" width="1276" height="316" rx="16" fill="url(#glowCyan)"/>
+  <rect x="2" y="2" width="1276" height="316" rx="16" fill="url(#glowViolet)"/>
+
+  <!-- Top luminous accent bar -->
+  <rect x="80" y="2" width="1120" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+  <!-- Left Circuit & Network Constellation -->
+  <g stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.4" fill="none">
+    <path d="M 28 72 L 96 72 L 128 104 L 198 104"/>
+    <path d="M 28 138 L 76 138 L 106 168 L 172 168"/>
+    <path d="M 48 232 L 116 232 L 148 200 L 210 200"/>
+    <path d="M 96 72 L 154 44 L 228 66"/>
+    <path d="M 128 104 L 106 168 L 148 200"/>
+    <path d="M 198 104 L 172 168"/>
+  </g>
+  <!-- Left Hex Block Motif -->
+  <g stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1.2" fill="#0D1B2A" fill-opacity="0.65">
+    <polygon points="86,104 102,95 118,104 118,122 102,131 86,122"/>
+    <polygon points="154,142 170,133 186,142 186,160 170,169 154,160"/>
+    <polygon points="118,184 134,175 150,184 150,202 134,211 118,202"/>
+  </g>
+  <g filter="url(#softGlow)">
+    <circle cx="96" cy="72" r="3.5" fill="#22D3EE"/>
+    <circle cx="198" cy="104" r="3" fill="#38BDF8"/>
+    <circle cx="172" cy="168" r="3.5" fill="#2563EB"/>
+    <circle cx="148" cy="200" r="3" fill="#8B5CF6"/>
+    <circle cx="228" cy="66" r="2.5" fill="#38BDF8"/>
+    <circle cx="48" cy="232" r="3" fill="#22D3EE"/>
+  </g>
+
+  <!-- Right Circuit & Blockchain/AI Geometry -->
+  <g stroke="#8B5CF6" stroke-opacity="0.25" stroke-width="1.4" fill="none">
+    <path d="M 1252 84 L 1184 84 L 1152 116 L 1082 116"/>
+    <path d="M 1252 156 L 1196 156 L 1166 186 L 1094 186"/>
+    <path d="M 1228 242 L 1156 242 L 1126 212 L 1068 212"/>
+    <path d="M 1184 84 L 1122 50 L 1048 76"/>
+    <path d="M 1152 116 L 1166 186 L 1126 212"/>
+    <path d="M 1082 116 L 1094 186"/>
+  </g>
+  <g stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" fill="#0D1B2A" fill-opacity="0.65">
+    <polygon points="1160,104 1176,95 1192,104 1192,122 1176,131 1160,122"/>
+    <polygon points="1096,144 1112,135 1128,144 1128,162 1112,171 1096,162"/>
+    <polygon points="1132,188 1148,179 1164,188 1164,206 1148,215 1132,206"/>
+  </g>
+  <g filter="url(#softGlow)">
+    <circle cx="1184" cy="84" r="3.5" fill="#8B5CF6"/>
+    <circle cx="1082" cy="116" r="3" fill="#22D3EE"/>
+    <circle cx="1094" cy="186" r="3.5" fill="#38BDF8"/>
+    <circle cx="1126" cy="212" r="3" fill="#2563EB"/>
+    <circle cx="1048" cy="76" r="2.5" fill="#8B5CF6"/>
+    <circle cx="1228" cy="242" r="3" fill="#22D3EE"/>
+  </g>
+
+  <!-- Subtle Eyebrow Pill -->
+  <g transform="translate(640, 58)">
+    <rect x="-188" y="-14" width="376" height="28" rx="14" fill="#0D1B2A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+    <circle cx="-170" cy="0" r="3.5" fill="#22D3EE"/>
+    <text x="4" y="4.5" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4">FULL-STACK · WEB3 · AI INFRASTRUCTURE</text>
+  </g>
+
+  <!-- Main Brand Identity -->
+  <text x="640" y="138" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="4.5">ITZ SOFTWARE DEVOPS</text>
+
+  <!-- Full Name -->
+  <text x="640" y="182" text-anchor="middle" fill="#EAF2FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="4.2">ABDULGANIYYU MUSTAPHA MUHAMMAD</text>
+
+  <!-- Center Luminous Rule -->
+  <rect x="380" y="204" width="520" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <!-- Role Headline -->
+  <text x="640" y="236" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="1.2">Software Engineer  ·  Full-Stack Developer  ·  Blockchain Engineer  ·  Smart Contract Developer</text>
+
+  <!-- Bottom Engineering Spec Strip -->
+  <g transform="translate(640, 278)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="-276" y="-12" width="120" height="24" rx="6" fill="#0D1B2A" stroke="#2563EB" stroke-opacity="0.45"/>
+    <text x="-216" y="4" text-anchor="middle" fill="#EAF2FF">NEXT.JS / TS</text>
+
+    <rect x="-140" y="-12" width="132" height="24" rx="6" fill="#0D1B2A" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="-74" y="4" text-anchor="middle" fill="#22D3EE">AGENTIC AI</text>
+
+    <rect x="8" y="-12" width="136" height="24" rx="6" fill="#0D1B2A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="76" y="4" text-anchor="middle" fill="#38BDF8">SOLIDITY / EVM</text>
+
+    <rect x="160" y="-12" width="120" height="24" rx="6" fill="#0D1B2A" stroke="#8B5CF6" stroke-opacity="0.45"/>
+    <text x="220" y="4" text-anchor="middle" fill="#C4B5FD">SOROBAN / RUST</text>
+  </g>
+</svg>

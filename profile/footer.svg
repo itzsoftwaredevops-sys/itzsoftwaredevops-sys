@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 156" width="1280" height="156" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">Itz Software DevOps — Build. Innovate. Secure. Ship.</title>
+  <desc id="footerDesc">Footer graphic for Abdulganiyyu Mustapha Muhammad (Itz Software DevOps): Engineering ideas into impactful digital products.</desc>
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="50%" stop-color="#0D1B2A"/>
+      <stop offset="100%" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="fAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1276" height="152" rx="14" fill="url(#fBg)" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="100" y="2" width="1080" height="2.5" rx="1.25" fill="url(#fAccent)"/>
+
+  <!-- Layered geometric waves -->
+  <path d="M 2 118 Q 220 82 460 112 T 920 104 T 1278 116 L 1278 140 Q 1278 154 1264 154 L 16 154 Q 2 154 2 140 Z" fill="url(#wave1)"/>
+  <path d="M 2 132 Q 300 104 640 128 T 1278 122 L 1278 140 Q 1278 154 1264 154 L 16 154 Q 2 154 2 140 Z" fill="url(#wave2)"/>
+
+  <!-- Subtle corner circuit accents -->
+  <g stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.2" fill="none">
+    <path d="M 36 44 L 108 44 L 130 66"/>
+    <path d="M 1244 44 L 1172 44 L 1150 66"/>
+  </g>
+  <circle cx="130" cy="66" r="3" fill="#22D3EE"/>
+  <circle cx="1150" cy="66" r="3" fill="#8B5CF6"/>
+
+  <!-- Tagline -->
+  <text x="640" y="58" text-anchor="middle" fill="#EAF2FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="4">BUILD. INNOVATE. SECURE. SHIP.</text>
+  <text x="640" y="88" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.6">Engineering ideas into impactful digital products  ·  Itz Software DevOps</text>
+  <text x="640" y="124" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">GITHUB.COM/ITZSOFTWAREDEVOPS-SYS</text>
+</svg>

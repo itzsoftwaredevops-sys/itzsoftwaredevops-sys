@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="archTitle archDesc">
+  <title id="archTitle">Itz Software DevOps — Core Engineering Domains</title>
+  <desc id="archDesc">Architecture overview connecting Full-Stack Engineering, AI Agent Governance, Blockchain and Smart Contracts, and Open-Source Infrastructure.</desc>
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="50%" stop-color="#0D1B2A"/>
+      <stop offset="100%" stop-color="#071324"/>
+    </linearGradient>
+    <linearGradient id="archBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="216" rx="14" fill="url(#archBg)" stroke="url(#archBorder)" stroke-width="1.2"/>
+
+  <!-- Connecting circuit lines from center hub to 4 domain cards -->
+  <g stroke-width="1.6" fill="none">
+    <path d="M 480 110 L 420 110 L 395 66 L 350 66" stroke="#38BDF8" stroke-opacity="0.65"/>
+    <path d="M 480 110 L 420 110 L 395 154 L 350 154" stroke="#22D3EE" stroke-opacity="0.65"/>
+    <path d="M 720 110 L 780 110 L 805 66 L 850 66" stroke="#8B5CF6" stroke-opacity="0.65"/>
+    <path d="M 720 110 L 780 110 L 805 154 L 850 154" stroke="#2563EB" stroke-opacity="0.75"/>
+  </g>
+  <circle cx="350" cy="66" r="3.5" fill="#38BDF8"/>
+  <circle cx="350" cy="154" r="3.5" fill="#22D3EE"/>
+  <circle cx="850" cy="66" r="3.5" fill="#8B5CF6"/>
+  <circle cx="850" cy="154" r="3.5" fill="#2563EB"/>
+
+  <!-- Center Core Hub -->
+  <g transform="translate(600, 110)">
+    <rect x="-120" y="-44" width="240" height="88" rx="12" fill="#0B192C" stroke="#22D3EE" stroke-width="1.6"/>
+    <rect x="-108" y="-34" width="216" height="4" rx="2" fill="url(#hubGrad)"/>
+    <text x="0" y="-6" text-anchor="middle" fill="#EAF2FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1.6">SYSTEMS ARCHITECTURE</text>
+    <text x="0" y="15" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">ITZ SOFTWARE DEVOPS</text>
+    <text x="0" y="33" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5">Deterministic · Verifiable · End-to-End</text>
+  </g>
+
+  <!-- Card 1: Top Left — AI Engineering -->
+  <g transform="translate(36, 26)">
+    <rect x="0" y="0" width="314" height="76" rx="10" fill="#0D1B2A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="14" y="14" width="4" height="48" rx="2" fill="#22D3EE"/>
+    <text x="28" y="31" fill="#EAF2FF" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">AI Engineering &amp; Agent Governance</text>
+    <text x="28" y="49" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Fail-closed policy enforcement &amp; audit trails</text>
+    <text x="28" y="65" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">MANDATE AI · CODEMIND AI · Ed25519 · DSL</text>
+  </g>
+
+  <!-- Card 2: Bottom Left — Full-Stack Engineering -->
+  <g transform="translate(36, 118)">
+    <rect x="0" y="0" width="314" height="76" rx="10" fill="#0D1B2A" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="14" y="14" width="4" height="48" rx="2" fill="#38BDF8"/>
+    <text x="28" y="31" fill="#EAF2FF" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Full-Stack &amp; Backend Systems</text>
+    <text x="28" y="49" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Typed APIs, RBAC, relational data &amp; E2E QA</text>
+    <text x="28" y="65" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">Next.js · NestJS · PostgreSQL · Prisma · Python</text>
+  </g>
+
+  <!-- Card 3: Top Right — Blockchain & Smart Contracts -->
+  <g transform="translate(850, 26)">
+    <rect x="0" y="0" width="314" height="76" rx="10" fill="#0D1B2A" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="14" y="14" width="4" height="48" rx="2" fill="#8B5CF6"/>
+    <text x="28" y="31" fill="#EAF2FF" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Blockchain &amp; Smart Contracts</text>
+    <text x="28" y="49" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Credential verification, escrow &amp; agent settlement</text>
+    <text x="28" y="65" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">Solidity · Hardhat · Stellar · Soroban (Rust)</text>
+  </g>
+
+  <!-- Card 4: Bottom Right — Open Source & Ecosystem -->
+  <g transform="translate(850, 118)">
+    <rect x="0" y="0" width="314" height="76" rx="10" fill="#0D1B2A" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="14" y="14" width="4" height="48" rx="2" fill="#2563EB"/>
+    <text x="28" y="31" fill="#EAF2FF" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Open-Source Engineering</text>
+    <text x="28" y="49" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Indexers, ZK/escrow tests &amp; Web3 client tooling</text>
+    <text x="28" y="65" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">88 Merged PRs · 30+ External Repositories</text>
+  </g>
+</svg>
