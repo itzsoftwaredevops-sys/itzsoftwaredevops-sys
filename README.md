@@ -61,6 +61,8 @@ Hi, I'm **Abdulganiyyu Mustapha Muhammad**, known online as **Itz Software DevOp
 
 ---
 
+[Portfolio and engineering case studies](https://abdulganiyyu-dev.web.app/)
+
 ## 🌐 Connect With Me
 
 <img src="./profile/section-divider.svg" width="100%" alt="" />
